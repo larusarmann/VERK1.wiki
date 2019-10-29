@@ -2,6 +2,10 @@
 fyrst gerði ég kassa utan
 
 
-![](https://cdn.discordapp.com/attachments/402386371995762689/638732277844803635/SPOILER_Opera_Snapshot_2019-10-29_132516_www.tinkercad.com.png)
-![](https://cdn.discordapp.com/attachments/402386371995762689/638732267883331585/SPOILER_Opera_Snapshot_2019-10-29_132452_www.tinkercad.com.png)
-![](https://cdn.discordapp.com/attachments/402386371995762689/638732225227128852/SPOILER_Opera_Snapshot_2019-10-29_132418_www.tinkercad.com.png)
+* Nokkur orð um tilgang og notkun hönnunar.
+* Taka saman helstu atriði og vandamál sem þarf að leysa.
+* Mælingar og skjámynd af hönnun með mælingum í Tinkercad.
+* Verkferlið; hvað var notað, hvað var gert og hvernig.
+* Tengill á hönnunarteikningu í Tinkercad til að skoða nánar í 3D.
+* Tengill á hönnunarteikningu vistuð hér í e. repository til að niðurhala.
+* Ljósmynd af 3D prentaðri lokaafurð.
