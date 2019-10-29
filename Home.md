@@ -1,5 +1,5 @@
 ### Arduino 3d print case og arduino og breadboard kassi úr incscape
-fyrst gerði ég kassa utan
+arduino case-ið var gert til að vernda arduinoið. 
 
 
 * Nokkur orð um tilgang og notkun hönnunar.
