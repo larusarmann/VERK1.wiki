@@ -2,7 +2,7 @@
 
 # tenglar á kóðaskrár í geymslunni
 
-[verkefni1](https://github.com/larusarmann/VERK1/edit/master/verkefni1.ino)
+[verkefni1](https://github.com/larusarmann/VERK1/tree-save/master/verkefni1.ino)
 
 # Svör við spurningum
 ## 5.1 Pushbutton (Digital Input) (2%)
