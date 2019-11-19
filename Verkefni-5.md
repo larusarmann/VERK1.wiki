@@ -3,6 +3,7 @@
 # tenglar á kóðaskrár í geymslunni
 
 [verkefni1](https://github.com/larusarmann/VERK1/tree-save/master/verkefni1.ino)
+[5.2](https://github.com/larusarmann/VERK1/blob/master/5.2)
 
 # Svör við spurningum
 ## 5.1 Pushbutton (Digital Input) (2%)
@@ -16,4 +17,6 @@
 ## 5.2 Potentiometer (Analog Input)(2%)
 
 ### Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
+-
 ### Hvað gerist ef við tengjum digital skynjara við analog pinna?
+-
