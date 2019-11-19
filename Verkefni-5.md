@@ -1,8 +1,8 @@
 # Tenglar á myndbönd
 
 # tenglar á kóðaskrár í geymslunni
-int buttonState = 0;
 
+[verkefni1](https://github.com/larusarmann/VERK1/edit/master/verkefni1.ino)
 
 # Svör við spurningum
 ## 5.1 Pushbutton (Digital Input) (2%)
