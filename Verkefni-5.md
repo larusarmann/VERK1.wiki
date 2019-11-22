@@ -18,6 +18,7 @@
 ## 5.2 Potentiometer (Analog Input)(2%)
 
 ### Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
--
+- Analog to Digital Converter er mjög gagnlegur eiginleiki sem breytir hliðstæðum spennu á pinna í stafrænt númer. Með því að breyta úr analog yfir í digital getum við byrjað að nota rafeindatækni til að tengja við analog.
+
 ### Hvað gerist ef við tengjum digital skynjara við analog pinna?
 -
