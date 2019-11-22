@@ -2,7 +2,7 @@
 
 # tenglar á kóðaskrár í geymslunni
 
-[verkefni1](https://github.com/larusarmann/VERK1/tree-save/master/verkefni1.ino)
+[5.1](https://github.com/larusarmann/VERK1/tree-save/master/5.1.ino)
 
 [5.2](https://github.com/larusarmann/VERK1/blob/master/5.2)
 
