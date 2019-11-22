@@ -4,7 +4,13 @@
 
 [5.1](https://github.com/larusarmann/VERK1/tree-save/master/5.1.ino)
 
-[5.2](https://github.com/larusarmann/VERK1/blob/master/5.2)
+[5.2](https://github.com/larusarmann/VERK1/blob/master/5.2.ino)
+
+[5.3](https://github.com/larusarmann/VERK1/blob/master/5.3.ino)
+
+[5.4](https://github.com/larusarmann/VERK1/blob/master/5.4.ino)
+
+
 
 # Svör við spurningum
 ## 5.1 Pushbutton (Digital Input) (2%)
@@ -21,4 +27,9 @@
 - Analog to Digital Converter er mjög gagnlegur eiginleiki sem breytir hliðstæðum spennu á pinna í stafrænt númer. Með því að breyta úr analog yfir í digital getum við byrjað að nota rafeindatækni til að tengja við analog.
 
 ### Hvað gerist ef við tengjum digital skynjara við analog pinna?
+- Takki er digital skynjari, Potentiometerið er lika einhvern vegin digital skynjari en getur farið frá 0-5v. Takkin getur verið bara 0v eða 5v, Ekkert a milli
+
+## 5.3 Using the Serial Monitor (1%)
+
+### Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?
 -
